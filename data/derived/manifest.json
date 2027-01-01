@@ -1,11 +1,11 @@
 {
   "schema": "universal_ridge_dust_radar_manifest.v1",
-  "generated_at": "2027-01-01T02:47:57.323690+00:00",
-  "build_id": "ef1d74c5edc6b11e",
-  "bundle_sha256": "ef1d74c5edc6b11ece3d4f52e7afff6e44a1c536f86d51936d686fa711200ffc",
+  "generated_at": "2027-01-01T11:16:26.102558+00:00",
+  "build_id": "8eae11377c11fbf7",
+  "bundle_sha256": "8eae11377c11fbf7293d68fc49d3a347f8a8e91a5459409122aca4baf15f2104",
   "bundle_url": "data/derived/universal_ridge_radar.json",
   "mode": "raw live public sources only",
-  "global_state": "CRITICAL",
+  "global_state": "FRAGILE",
   "feed_count": 18,
   "failed_count": 2
 }
